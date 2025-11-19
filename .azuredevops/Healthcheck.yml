@@ -1,0 +1,26 @@
+trigger:
+  - none
+
+schedules:
+  - cron: '0 0 * * SAT'
+    displayName: Visualizing Expired Customer Ledgers - Weekly healthcheck
+    branches:
+      include:
+        - main
+    always: true
+
+resources:
+  repositories:
+    - repository: BuildTemplates
+      type: git
+      name: Templates/BuildTemplates
+
+stages:
+  - stage: PR
+    dependsOn: []
+    jobs:
+      - template: CI_Template.yml@BuildTemplates
+        parameters:
+          version: 'healthcheck'
+          publishArtifact: false
+          variableGroup: ''

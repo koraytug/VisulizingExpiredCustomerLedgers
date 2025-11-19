@@ -1,0 +1,16 @@
+{
+  "name": "SOCITAS Ruleset",
+  "includedRuleSets": [
+    {
+      "action": "Default",
+      "path": "https://socitas-gmbh.github.io/BCRuleset/SOCITAS.ruleset.json"
+    }
+  ],
+  "rules": [
+    {
+      "id": "AA0247",
+      "action": "None",
+      "justification": "Enforcing Namespaces"
+    }
+  ]
+}

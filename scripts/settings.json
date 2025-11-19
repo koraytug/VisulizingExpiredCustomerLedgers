@@ -1,0 +1,41 @@
+{
+    "name":"Visualizing Expired Customer Ledgers",
+    "memoryLimit": "10G",
+    "installApps": "../app/app/dependencies",
+    "installTestApps": "",
+    "previousApps": "",
+    "appFolders": "app",
+    "testFolders": "",    
+    "doNotRunTests": true, 
+    "failOn": "warning",       
+    "installTestRunner": false,
+    "installTestFramework": false,
+    "installTestLibraries": false,
+    "installPerformanceToolkit": false,
+    "doNotSignApps": false,
+    "enableCodeCop": true,
+    "enableAppSourceCop": true,
+    "enablePerTenantExtensionCop": true,
+    "enableUICop": true,
+    "bcContainerHelperVersion": "latest",
+    "additionalCountries": "",
+    "vaultNameForLocal": "KeyVault",
+    "rulesetFile": "app/.codeanalyzer/SOCITAS.ruleset.json",
+    "AppSourceCopMandatoryAffixes": "SOC",
+    "AppSourceCopSupportedCountries": "US,DE",    
+    "versions": [
+        {
+            "version": "ci",
+            "artifact": "/onprem/26.0.30643.33317/de",
+            "cacheImage": true
+        },
+        {
+            "version": "nextmajor",
+            "artifact": "///de/NextMajor"
+        },
+        {
+            "version": "nextminor",
+            "artifact": "///de/NextMinor"
+        }
+    ]
+}

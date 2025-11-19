@@ -1,0 +1,44 @@
+{
+  "id": "07bb1833-aed4-483b-a1c2-9be8125790f7",
+  "name": "Test Visualizing Expired Customer Ledgers",
+  "publisher": "SOCITAS",
+  "version": "26.0.0.0",
+  "brief": "Test",
+  "description": "Test",
+  "privacyStatement": "http://www.socitas.de",
+  "EULA": "http://www.socitas.de",
+  "help": "http://www.socitas.de",
+  "url": "http://www.socitas.de",
+  "contextSensitiveHelpUrl": "http://www.socitas.de",
+  "logo": "res/logo.png",
+  "application": "26.0.0.0",
+  "platform": "26.0.0.0",
+  "idRanges": [
+    {
+      "from": 95000,
+      "to": 99999
+    }
+  ],
+  "dependencies": [
+    {
+      "appId": "fe1383f8-d4be-4d1f-98c8-654b59a32c2e",
+      "name": "Visualizing Expired Customer Ledgers",
+      "publisher": "SOCITAS",
+      "version": "26.0.0.0"
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "15.0",
+  "target": "Cloud",
+  "features": [
+    "TranslationFile",
+    "NoImplicitWith"
+  ],
+  "supportedLocales": [
+    "de-DE"
+  ]
+}
